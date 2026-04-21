@@ -1,0 +1,56 @@
+.van-calendar {
+  border-radius: 4px;
+  overflow: hidden;
+  .van-button--primary {
+      background: #07B589;
+      border: #07B589;
+  }
+  .van-calendar__selected-day {
+    background: #07B589;
+    color: #fff;
+  }
+  .van-calendar__day--end,
+  .van-calendar__day--start,
+  .van-calendar__day--start-end,
+  .van-calendar__day--multiple-middle,
+  .van-calendar__day--multiple-selected {
+    background: #07B589;
+  }
+  .van-calendar__day--middle {
+    color: #07B589 ;
+  }
+  .bottom-dot {
+    position: relative;
+    &::after {
+      position: absolute;
+      content: '';
+      bottom: 13px;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 4px;
+      width: 4px;
+      border-radius: 50%;
+      background: #07B589;
+    }
+  }
+  .van-calendar__day--selected.bottom-dot::after {
+    background: #ffffff;
+  }
+  .van-calendar__day--middle.bottom-dot {
+    background: #e9f8f2;
+  }
+  .van-cell {
+    height: 54px;
+    display: flex;
+    align-items: center;
+  }
+
+  .van-calendar__footer {
+    margin-bottom: 18px;
+    .van-button--primary {
+      background: #07B589;
+      height: 44px;
+      font-size: 16px;
+    }
+  }
+}

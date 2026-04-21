@@ -1,0 +1,93 @@
+{
+  "id": "5152708",
+  "name": "加工移动端",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "47334771",
+      "name": "展开收起",
+      "font_class": "zhankaishouqi",
+      "unicode": "e614",
+      "unicode_decimal": 58900
+    },
+    {
+      "icon_id": "47334683",
+      "name": "按钮箭头",
+      "font_class": "anniujiantou",
+      "unicode": "e613",
+      "unicode_decimal": 58899
+    },
+    {
+      "icon_id": "47334553",
+      "name": "警示",
+      "font_class": "jingshi",
+      "unicode": "e612",
+      "unicode_decimal": 58898
+    },
+    {
+      "icon_id": "47334549",
+      "name": "定位",
+      "font_class": "dingwei",
+      "unicode": "e611",
+      "unicode_decimal": 58897
+    },
+    {
+      "icon_id": "47300921",
+      "name": "头部返回",
+      "font_class": "toubufanhui",
+      "unicode": "e60f",
+      "unicode_decimal": 58895
+    },
+    {
+      "icon_id": "47300920",
+      "name": "弹窗关闭",
+      "font_class": "danchuangguanbi",
+      "unicode": "e610",
+      "unicode_decimal": 58896
+    },
+    {
+      "icon_id": "47294963",
+      "name": "新增",
+      "font_class": "xinzeng",
+      "unicode": "e60e",
+      "unicode_decimal": 58894
+    },
+    {
+      "icon_id": "47294955",
+      "name": "日历",
+      "font_class": "rili",
+      "unicode": "e60c",
+      "unicode_decimal": 58892
+    },
+    {
+      "icon_id": "47294954",
+      "name": "删除",
+      "font_class": "shanchu",
+      "unicode": "e60d",
+      "unicode_decimal": 58893
+    },
+    {
+      "icon_id": "47294938",
+      "name": "编辑",
+      "font_class": "bianji",
+      "unicode": "e60b",
+      "unicode_decimal": 58891
+    },
+    {
+      "icon_id": "47260656",
+      "name": "不通过",
+      "font_class": "butongguo",
+      "unicode": "e601",
+      "unicode_decimal": 58881
+    },
+    {
+      "icon_id": "47260655",
+      "name": "通过",
+      "font_class": "tongguo",
+      "unicode": "e602",
+      "unicode_decimal": 58882
+    }
+  ]
+}
